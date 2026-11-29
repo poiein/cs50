@@ -1,0 +1,9 @@
+site_name: CS50 2026 Notes
+site_url: https://poiein.github.io/cs50/
+site_author: freya
+nav:
+theme:
+  name: material
+
+markdown_extensions:
+  - pymdownx.caret

@@ -1,0 +1,28 @@
+
+# 虚拟环境
+.venv/
+venv/
+env/
+
+# MkDocs 生成
+site/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# C 编译产物
+*.o
+*.out
+a.out
+
+# 系统/编辑器
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# 日志/临时
+*.log
+*.tmp
