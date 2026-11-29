@@ -1,7 +1,7 @@
 # Week0 Scratch
-submit: https://submit.cs50.io/courses/1/
+[submit](https://submit.cs50.io/courses/1/)
 
-week0: https://cs50.harvard.edu/x/weeks/0/
+[week0](https://cs50.harvard.edu/x/weeks/0/)
 
 ## Problem Set
 my problem:
