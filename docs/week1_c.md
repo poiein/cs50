@@ -1,14 +1,67 @@
 # Week1 C
 
-https://cs50.dev/
+[do homework](https://cs50.dev/)
 
-week1: https://cs50.harvard.edu/x/weeks/1/
-https://cs50.ai/
+[week1](https://cs50.harvard.edu/x/weeks/1/)
 
-## notes
-### source code and machine code
+[duck](https://cs50.ai/)
 
-### some jargon
+## compilation:source code and machine code
+
+![alt text](image.png)
+(according to CS:APP)
+
+How does my C program(source code `hello.c`) become something the CPU can execute?
+
+1.Preprocessing phase.
+Processes #include and macros
+`hello.i`
+
+```bash
+clang -E hello.c -o hello.i
+```
+
+2.Compilation phase. 
+C code → Assembly code
+`hello.s`
+```bash
+clang -S hello.i -o hello.s
+```
+
+3.Assembly phase.
+The assembler translates assembly instructions into machine code.
+`hello.o` an object file.
+```bash
+clang -O hello.s -o hello.o
+```
+
+4.Linking phase.
+
+`hello (executable)`
+“an executable object file (or simply executable) that is ready to be loaded into memory and executed by the system.”
+(Excerpt From `Computer Systems: A Programmer's Perspective`, written by Randal E. Bryant)
+```bash
+clang hello.o -o hello
+```
+
+
+Then,
+
+5.Executable Program.
+Ready to be loaded and executed.
+```bash
+./hello
+```
+Expected output:
+```text
+hello, world
+```
+
+6.CPU Execution.
+The processor executes machine instructions
+
+
+## some jargon
 GUI:graphical user interface
 CLI:command-line interface
 
@@ -18,12 +71,12 @@ make hello #compile the source code into machine code ,create a new file hello
 ./hello # run the program hello
 ```
 
-### what you'll learn
+## what I've learned
 1.condition and loop
 2.function
 3.correctness,design,style
 
-### mario
+## mario
 ```c
 #include <stdio.h>
 int main(void)
@@ -33,7 +86,6 @@ int main(void)
         for (int column= 0;column<3;column++)
         {
             printf("#");
-
         }
         printf("\n");
     }
@@ -51,14 +103,13 @@ int main(void)
         for (int column= 0;column<n;column++)
         {
             printf("#");
-
         }
         printf("\n");
     }
 }
 ```
 
-### operators and integer overflow
+## operators and integer overflow
 
 for an n-bit signed integer,the range is `-2**(n-1) to  2**(n-1)-1`.
 C uses signed integers (which can be positive or negative) by default, 1 bit is sacrificed to act as the sign bit (0 for positive, 1 for negative).

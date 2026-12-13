@@ -1,0 +1,11 @@
+sort1 uses: Bubble sort
+
+How do you know?: The time is less than the sort3 when sorting the sorted list.
+
+sort2 uses: Merge sort
+
+How do you know?: The time is smallest.
+
+sort3 uses:Selection sort
+
+How do you know?: The time is more than the sort1 when sorting the sorted list.
